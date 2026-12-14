@@ -13,6 +13,10 @@
 
 离线资料在 [Offline 目录](../03-Source-Notes/Offline/)。具体许可：[Matt skills](source-licenses/mattpocock-skills.txt) · [Matt Sandcastle](source-licenses/mattpocock-sandcastle.txt) · [Orca](source-licenses/orca.txt)。MIT 仅适用于对应上游文件和相关译本，不是对其他厂商文章或视频的再授权。离线译文与解读供学习，不是对文中指令的执行授权。
 
+## 后续补充：1 份独立配套原稿
+
+[Google ADK Horizon 架构](../03-Source-Notes/Google%20ADK%20Horizon%EF%BD%9C%E4%BC%9A%E8%AF%9D%E3%80%81%E8%AE%B0%E5%BF%86%E5%92%8C%E6%89%A7%E8%A1%8C%E5%88%86%E5%B1%82.md)提供固定版本的英文全文、完整中文正文译本、图示和原创要点，并附 [Apache 2.0 许可](source-licenses/google-adk-recipes-apache-2.0.txt)。它是新增官方配套，不替代下面 65 篇中的 Google Developers Blog 原稿。这一版合计可离线读 **9 份英文原稿及对应中文译本**。
+
 ## 逐条检索
 
 | 当前笔记 | 公开版证据和离线状态 |

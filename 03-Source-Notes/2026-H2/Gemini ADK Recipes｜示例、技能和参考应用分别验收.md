@@ -43,3 +43,7 @@ public_reproduction: link-and-original-notes-only
 已阅读官方原文。未安装 Recipes、运行 Horizon 或创建云资源；GitHub 代码许可证不等于此博客或图片转载许可。
 
 关联：「半年回溯｜工程架构与自媒体」
+
+## 可离线阅读的官方配套文档
+
+[Google ADK Horizon 的英文原稿、中文全译和中文要点](../Google%20ADK%20Horizon%EF%BD%9C%E4%BC%9A%E8%AF%9D%E3%80%81%E8%AE%B0%E5%BF%86%E5%92%8C%E6%89%A7%E8%A1%8C%E5%88%86%E5%B1%82.md) 已收录。它来自 Google 官方 Apache 2.0 仓库，是同主题的架构源码文档，不是本博客的译文。
