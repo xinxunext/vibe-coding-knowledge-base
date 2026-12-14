@@ -11,7 +11,7 @@
 ## 本地使用
 
 ```sh
-git clone https://github.com/xinxunextjason/vibe-coding-knowledge-base.git
+git clone https://github.com/xinxunext/vibe-coding-knowledge-base.git
 cd vibe-coding-knowledge-base
 ```
 
