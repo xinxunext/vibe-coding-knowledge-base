@@ -6,20 +6,40 @@ original_url: https://developers.googleblog.com/en/three-layers-one-repo-a-tour-
 author: Google Gemini 官方
 published_at: '2026-10-15'
 collected_at: '2026-12-14T06:22:38Z'
-updated_at: '2026-12-14T06:22:38Z'
+updated_at: '2026-12-14'
 content_type: source-note
 tags:
 - history-backfill
 - agent-architecture
 verification_status: dated-primary
+public_reproduction: link-and-original-notes-only
 ---
 
 # Gemini ADK Recipes｜示例、技能和参考应用分别验收
 
-[原始证据](https://developers.googleblog.com/en/three-layers-one-repo-a-tour-of-googleadk-recipes/)
+## 英文原稿与中文译文
 
-一套源树为不同产品面提供可运行配方、易装技能和参考部署；文章列举远程代理的会话、隔离、记忆与评估。模板评审应分别看能否运行、能否换沙盒、质量门禁覆盖什么；不把生成脚手架当生产达标。
+- 英文原稿：[Three layers, one repo: a tour of google/adk-recipes](https://developers.googleblog.com/en/three-layers-one-repo-a-tour-of-googleadk-recipes/)。
+- 公开版不收录英文全文或中文全文译文。Google 开发者文档的 [站点政策](https://developers.google.com/terms/site-policies) 要求查看具体页面的许可声明；未在这篇开发者博客确认许可。下文是中文原创解读。
 
-**核验边界：** 原始正文已核对，未独立运行；技术建议不等同发布时的所有功能。
+## 中文解读
+
+同一仓库通过不同目录提供参考设计、可安装技能和可部署服务。共用来源不意味着三类交付用同一个验收结果。
+
+## 详细笔记
+
+- **`core/` 验证可复用模式。** Horizon 是长时运行参考样板。先复现最小会话，再分别验收会话状态、跨会话记忆、恢复、用户级隔离。
+- **`plugins/` 关注可安装技能。** 零售示例需要理解助手加载说明、配置依赖及质量门禁。识别技能成功只是起点，换宿主时仍应验证权限和执行结果。
+- **`contrib/` 关注全链路。** 参考服务要能跨进程启动、通过探针、收敛异常，并留可复查的部署与回收记录。进入仓库也不等于进了 Agent Garden 的精选目录。
+- **机器读和人读各自可用。** 结构化清单便于代理发现，`AGENTS.md` 告诉代理怎么处理，人类还需要简洁 README 解释依赖、限制和验证路径。
+- **已有 CI 不代表达标。** 文章列举可运行检查和行为评测；移植到自己的环境，需要重测网络权限、敏感数据边界、记忆行为和退出条件。
+
+## 应用例子（合成）
+
+为工单归档做三张验收卡：两轮重启后恢复同一编号；第二个宿主可读技能但未授权时不能抓数据；参考服务本地从冷启动到健康检查通过，能按步骤撤销部署。
+
+## 核验边界
+
+已阅读官方原文。未安装 Recipes、运行 Horizon 或创建云资源；GitHub 代码许可证不等于此博客或图片转载许可。
 
 关联：「半年回溯｜工程架构与自媒体」

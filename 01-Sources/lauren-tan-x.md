@@ -10,3 +10,9 @@
 | 2026-08-31 | [The Complete Guide to pstack Pt. 1](https://x.com/poteto/status/2094457600259842065) | [原附件](https://x.com/i/article/2094151284949688320) | 原帖可核第一部分发布介绍，长文未取得。 |
 | 2026-06-24 | [Loops You Can Trust](https://x.com/poteto/status/2069824386283319343) | [原附件](https://x.com/i/article/2066965659259686912) | 原帖嵌入只有链接，长文未取得。 |
 | 2026-09-21 | [X 原生视频：大规模 PR 发布](https://x.com/poteto/status/2102050467505430555) | [原附件](https://twitter.com/poteto/status/2102050467505430555/video/1) | 原帖可核发布说明和作者自报数量，未看到视频正文，不将自报当实绩或独立结论。 |
+
+## 英文原稿、中文译文和证据状态
+
+- 六条链接是 Lauren Tan 的一手发布入口；嵌入能核对账号、时间和部分短介绍，不等同于获得长文或视频正文。
+- 五篇长文与一条原生视频均未核验核心内容、全文转载或翻译授权，不提供离线原稿、全译或伪造要点。
+- 如果主题是工程验证，可转读 Matt 频道的 [Lauren 访谈](https://www.youtube.com/watch?v=MN9dGgmLyso) 和对应 [[视频｜Matt 访谈 Lauren：把可确定的步骤交给脚本]]。该笔记只引用核过的时间段，不能倒填成任何一篇 X 原帖的结论。
