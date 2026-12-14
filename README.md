@@ -1,2 +1,26 @@
-# vibe-coding-knowledge-base
-面向大型工程的 Vibe Coding 与 Agent 架构知识库：一手来源、工程案例、复用方法，以及 Obsidian / Codex 检索指南。
+# Vibe Coding 技术知识库
+
+面向需要在现有大型代码库里交付软件的人，也记录 Agent 如何辅助一人团队做内容研究、审稿和发布。这里整理一手机制、适用条件、踩坑点和可复用做法，不收泛 AI 新闻或入门教程。
+
+## 从哪里开始
+
+- **大型工程**：[决策、执行和验收三层](04-Knowledge/%E5%A4%A7%E5%9E%8B%E5%B7%A5%E7%A8%8B%EF%BD%9C%E5%86%B3%E7%AD%96%E3%80%81%E6%89%A7%E8%A1%8C%E5%92%8C%E9%AA%8C%E6%94%B6%E4%B8%89%E5%B1%82.md)。看如何用 ADR、隔离分支和集成验证把大任务拆开。
+- **内容运营**：[素材、证据与发布闸门](04-Knowledge/%E8%87%AA%E5%AA%92%E4%BD%93%E5%86%85%E5%AE%B9%E5%B7%A5%E5%8E%82%EF%BD%9C%E7%B4%A0%E6%9D%90%E3%80%81%E8%AF%81%E6%8D%AE%E4%B8%8E%E5%8F%91%E5%B8%83%E9%97%B8%E9%97%A8.md)。看如何让文章和播客共享一份可核验证据，保留人工发布批准。
+- **查案例**：[研究导航](00-Dashboard/%E7%A0%94%E7%A9%B6%E5%AF%BC%E8%88%AA.md) · [来源与证据等级](01-Sources/README.md) · [本地 Codex 用法](docs/codex.md)
+
+## 本地使用
+
+```sh
+git clone https://github.com/xinxunextjason/vibe-coding-knowledge-base.git
+cd vibe-coding-knowledge-base
+```
+
+- **Obsidian**：把克隆下来的仓库目录作为现有 Vault 打开，从 `00-Dashboard/研究导航.md` 进入。
+- **本地 Codex**：用同一目录启动会话，直接检索 Markdown，不需要装 Obsidian，也不需要接 MCP。
+- **更新本地副本**：在目录里运行 `git pull --ff-only`。该命令只能同步已发布到 GitHub 的内容。
+
+## 收录和引用
+
+首版包含公开来源笔记和两篇架构综述，核心回溯范围为 **2026-06-14 至 2026-12-14**；另保留少量仍有参考价值的更早资料。笔记保留原始链接与验证状态；不是全网收录，也不镜像第三方全文、字幕或媒体。来源材料权利归各权利人。项目与所列厂商或作者无隶属关系。
+
+修正证据、日期或误读时，请提供一手链接和对应章节、版本或视频时间点。不要提交私有文件、访问凭证或第三方全文。
